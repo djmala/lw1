@@ -15,5 +15,4 @@ for ($i = 0; $i < $length; $i++) {
     }
 }
 
-echo ($sumFirst == $sumLast) ? "Равны" : "Не равны";
-?>
+echo ($sumFirst === $sumLast) ? "Равны" : "Не равны";
